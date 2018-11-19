@@ -17,6 +17,7 @@ This is an addon that extends the functionality of ModulePartVariants
 * This uses lazy/cumulative processing, so you may stack multiple ModulePartVariants to separate features, but keep in mind that you will need to undo the changes made in a different variant if that is the desired behavior
 * Any persistent field for any module may be set, both stock and otherwise
 * Resources will be added if they don't exist yet or removed if set to = none
+* If you need to alter an aspect of a PartModule that is not available through its fields, please let me know
 
 ### Examples
 <details><summary>Resource Selector</summary><p>
