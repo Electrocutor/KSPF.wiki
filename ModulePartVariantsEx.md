@@ -1,4 +1,4 @@
-# PartVariantsEx
+# ModulePartVariantsEx
 This is an addon that extends the functionality of ModulePartVariants
 
 ### Syntax
